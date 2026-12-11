@@ -9,6 +9,8 @@ Poll **any** GitHub repo's **commits or issues**, **filter** them by message / a
 diff content, and get **notified** via ntfy, Discord, Slack, Telegram, email - anything
 [Apprise](https://github.com/caronc/apprise) supports.
 
+![github-watcher web UI: watches with their filters, and a form to create one](docs/screenshot-ui.png)
+
 Built for repos you **don't own** (where webhooks and GitHub Actions aren't an option): it polls the
 public REST API efficiently using ETag conditional requests, so idle polls cost nothing against your
 rate limit.
